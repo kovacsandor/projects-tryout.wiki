@@ -1,1 +1,1 @@
-![](https://github.com/kovacsandor/projects-tryout/blob/main/images/1%20-%20Navigating%20to%20My%20tasks.jpg)
+![Alt text](https://github.com/kovacsandor/projects-tryout/blob/main/images/1%20-%20Navigating%20to%20My%20tasks.jpg)
